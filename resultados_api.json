@@ -1,0 +1,56 @@
+[
+  {
+    "case": "Completa",
+    "question": "¿Cuántos días tengo para pedir un reembolso y qué documentos debo adjuntar?",
+    "expected_status": "completa",
+    "automatic_check": true,
+    "seconds": 1.46,
+    "response": {
+      "status": "completa",
+      "answer": "Tienes 15 días calendario desde la fecha del gasto para pedir un reembolso y debes adjuntar la factura y el comprobante de pago.",
+      "sources": [
+        {
+          "id": 2,
+          "filename": "reembolsos.md",
+          "page": null,
+          "position": 1,
+          "text": "# Política de reembolsos El equipo de Finanzas tramita solicitudes de reembolso por gastos de trabajo previamente autorizados. El plazo para presentar una solicitud es de 15 días calendario contados desde la fecha del gasto. Para solicitar un reembolso se debe adjuntar la factura y el comprobante de pago. La solicitud se presenta por el portal interno, en la sección Gastos. El medio de pago de los reembolsos aprobados es la transferencia bancaria a la cuenta registrada por el empleado.",
+          "score": 0.783
+        }
+      ]
+    }
+  },
+  {
+    "case": "Parcial",
+    "question": "¿Quién gestiona el acceso a la VPN? ¿Cuál es el presupuesto anual de Soporte TI?",
+    "expected_status": "parcial",
+    "automatic_check": true,
+    "seconds": 2.56,
+    "response": {
+      "status": "parcial",
+      "answer": "El equipo de Soporte TI gestiona las solicitudes de acceso a la VPN corporativa.\n\nInformación insuficiente para responder «¿Cuál es el presupuesto anual de Soporte TI?».",
+      "sources": [
+        {
+          "id": 1,
+          "filename": "acceso-remoto.md",
+          "page": null,
+          "position": 1,
+          "text": "# Acceso remoto El equipo de Soporte TI gestiona las solicitudes de acceso a la VPN corporativa. Cada solicitud debe incluir el nombre del empleado y la aprobación de su responsable directo. El uso de la VPN requiere autenticación multifactor y un equipo corporativo actualizado. Las incidencias se reportan en el portal interno de Soporte TI.",
+          "score": 0.784
+        }
+      ]
+    }
+  },
+  {
+    "case": "Sin evidencia",
+    "question": "¿Cuántos días de vacaciones anuales tiene un empleado?",
+    "expected_status": "insuficiente",
+    "automatic_check": true,
+    "seconds": 1.49,
+    "response": {
+      "status": "insuficiente",
+      "answer": "No encontré información suficiente en los documentos cargados para responder esa pregunta.",
+      "sources": []
+    }
+  }
+]

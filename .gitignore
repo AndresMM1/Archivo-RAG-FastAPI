@@ -1,0 +1,5 @@
+.runtime/
+.venv/
+data/
+__pycache__/
+*.pyc

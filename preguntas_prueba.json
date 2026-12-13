@@ -1,0 +1,50 @@
+[
+  {
+    "categoria": "Completa",
+    "tipo": "documentos ficticios",
+    "pregunta": "¿Cuántos días tengo para pedir un reembolso y qué documentos debo adjuntar?",
+    "estado_esperado": "completa",
+    "terminos_minimos": ["15 días", "factura", "comprobante"],
+    "debe_tener_fuentes": true
+  },
+  {
+    "categoria": "Parcial",
+    "tipo": "documentos ficticios",
+    "pregunta": "¿Quién gestiona el acceso a la VPN? ¿Cuál es el presupuesto anual de Soporte TI?",
+    "estado_esperado": "parcial",
+    "terminos_minimos": ["gestiona", "soporte ti", "información insuficiente", "presupuesto"],
+    "debe_tener_fuentes": true
+  },
+  {
+    "categoria": "Sin evidencia",
+    "tipo": "documentos ficticios",
+    "pregunta": "¿Cuántos días de vacaciones anuales tiene un empleado?",
+    "estado_esperado": "insuficiente",
+    "terminos_minimos": ["no encontré información suficiente"],
+    "debe_tener_fuentes": false
+  },
+  {
+    "categoria": "Completa",
+    "tipo": "curriculum",
+    "pregunta": "¿Qué certificación de AWS figura en el CV?",
+    "estado_esperado": "completa",
+    "terminos_minimos": ["aws certified cloud practitioner"],
+    "debe_tener_fuentes": true
+  },
+  {
+    "categoria": "Parcial",
+    "tipo": "curriculum",
+    "pregunta": "¿Qué base vectorial usó en el proyecto RAG local? ¿Cuál es el presupuesto anual del proyecto RAG local?",
+    "estado_esperado": "parcial",
+    "terminos_minimos": ["chromadb", "información insuficiente", "presupuesto"],
+    "debe_tener_fuentes": true
+  },
+  {
+    "categoria": "Sin evidencia",
+    "tipo": "curriculum",
+    "pregunta": "¿Cuál es la aspiración salarial del candidato?",
+    "estado_esperado": "insuficiente",
+    "terminos_minimos": ["no encontré información suficiente"],
+    "debe_tener_fuentes": false
+  }
+]

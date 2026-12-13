@@ -1,0 +1,56 @@
+[
+  {
+    "case": "Completa",
+    "question": "¿Qué certificación de AWS figura en el CV?",
+    "expected_status": "completa",
+    "automatic_check": true,
+    "seconds": 1.27,
+    "response": {
+      "status": "completa",
+      "answer": "La certificación de AWS que figura en el CV es AWS Certified Cloud Practitioner.",
+      "sources": [
+        {
+          "id": 10,
+          "filename": "CV_Andres_Mora_AI_Engineer_1Col-v2.pdf",
+          "page": 1,
+          "position": 6,
+          "text": "inferencia en CPU y la búsqueda vectorial para consulta segura de documentos sin dependencia de APIs externas. CERTIFICACIONES Microsoft Certified: Azure AI Apps and Agents Developer Associate (AI-103) Microsoft Certified: Azure AI Fundamentals (AI-901)| Microsoft Certified: Azure Fundamentals (AZ-900) AWS Certified Cloud Practitioner | ITIL 4 Foundation Certificate in IT Service Management EDUCACIÓN E IDIOMAS Universidad de Bogotá Jorge Tadeo Lozano — Ingeniería de Sistemas 2020 – 2024 Idiomas: Español (Nativo) | Inglés (B2 – Intermedio Alto) • • • • • • • • • • • •",
+          "score": 0.419
+        }
+      ]
+    }
+  },
+  {
+    "case": "Parcial",
+    "question": "¿Qué base vectorial usó en el proyecto RAG local? ¿Cuál es el presupuesto anual del proyecto RAG local?",
+    "expected_status": "parcial",
+    "automatic_check": true,
+    "seconds": 2.27,
+    "response": {
+      "status": "parcial",
+      "answer": "En el proyecto RAG local se utilizó ChromaDB como base de datos vectorial.\n\nInformación insuficiente para responder «¿Cuál es el presupuesto anual del proyecto RAG local?».",
+      "sources": [
+        {
+          "id": 4,
+          "filename": "AI Engineering Andres Mora.pdf",
+          "page": 2,
+          "position": 4,
+          "text": "RAG locales utilizando bases de datos vectoriales como ChromaDB y modelos open-source (Ollama / Llama). 7. ¿Has trabajado con frameworks de IA como LangChain, LangGraph, Semantic Kernel, LlamaIndex o herramientas equivalentes? Sí. He trabajado principalmente con LangChain para la construcción de cadenas RAG, ingeniería de prompts y conexión con herramientas (tool/function calling), complementado con capacidades de orquestación en Azure AI Foundry. Herramientas de desarrollo asistido por IA 8. ¿Tienes experiencia utilizando herramientas de desarrollo asistido por IA, como GitHub Copilot, Cursor, Claude Code, Codex, Kiro o similares? Sí. Utilizo herramientas de desarrollo asistido por IA como GitHub Copilot en mi flujo de trabajo diario para acelerar la construcción de componentes, pruebas y documentación.",
+          "score": 0.603
+        }
+      ]
+    }
+  },
+  {
+    "case": "Sin evidencia",
+    "question": "¿Cuál es la aspiración salarial del candidato?",
+    "expected_status": "insuficiente",
+    "automatic_check": true,
+    "seconds": 0.01,
+    "response": {
+      "status": "insuficiente",
+      "answer": "No encontré información suficiente en los documentos cargados para responder esa pregunta.",
+      "sources": []
+    }
+  }
+]
