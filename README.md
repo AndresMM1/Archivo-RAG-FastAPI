@@ -9,7 +9,7 @@ API local para indexar archivos PDF, Markdown y TXT, recuperar fragmentos releva
 - Embeddings locales y persistencia del índice.
 - Respuestas en tres estados: completa, parcial o insuficiente.
 - Documentación interactiva Swagger.
-- Generación de respuestas con GPT-4.1 en Azure OpenAI.
+- Generación de respuestas en Azure OpenAI.
 
 ## Requisitos
 
@@ -117,18 +117,17 @@ Consulta la ejecución validada en [EVIDENCIA_EJECUCION.md](EVIDENCIA_EJECUCION.
 
 ## Cómo funciona el RAG
 
-El lector extrae el texto de cada PDF y conserva su número de página. Los documentos se dividen en fragmentos de hasta 900 caracteres con solapamiento. FastEmbed genera embeddings multilingües de 384 dimensiones. SQLite guarda los vectores, el texto y su procedencia. NumPy calcula la similitud del coseno con la pregunta para recuperar el contexto.
+El lector extrae el texto de cada PDF y conserva su número de página. Los documentos se dividen en fragmentos de hasta 900 caracteres con solapamiento. FastEmbed genera embeddings multilingües. SQLite guarda los vectores, el texto y su procedencia. NumPy calcula la similitud del coseno con la pregunta para recuperar el contexto.
 
 El generador produce una respuesta con identificadores de fragmentos. La aplicación comprueba que los identificadores pertenezcan al contexto recuperado y que las cifras escritas con dígitos aparezcan en las fuentes citadas.
 
 ## Limitaciones y mejoras
 
 - Los PDF escaneados requieren OCR.
-- La búsqueda compara los vectores en memoria. Para un corpus mayor se puede evaluar Chroma o FAISS.
+- La búsqueda compara los vectores en memoria. Para data  mas grande se puede evaluar Chroma o FAISS.
 - La cita y las cifras requieren revisión semántica. Se puede evaluar el respaldo de cada afirmación con más preguntas.
 - El índice es compartido y la aplicación está pensada para una demostración local.
 
-## Desarrollo asistido por IA
 
-Se utilizó Codex para generar el esqueleto y apoyar la implementación, la documentación y las pruebas. El desarrollo se orientó por etapas, revisando los documentos, las preguntas, la configuración de Azure y la correspondencia entre respuestas y páginas citadas. El flujo permitió estudiar cómo recuperar un fragmento y evaluar si respalda la respuesta.
+
 
